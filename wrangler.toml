@@ -1,0 +1,13 @@
+name = "bosking-shortlink"
+compatibility_date = "2023-10-01"
+
+[env.production]
+name = "bosking-shortlink"
+
+[[kv_namespaces]]
+binding = "SHORTLINKS"
+id = "74812e94617a4b53bbdb87849621cf79"
+
+[[kv_namespaces]]  
+binding = "ANALYTICS"
+id = "291550fbdc4a48729ef3233ce2eb2515"
